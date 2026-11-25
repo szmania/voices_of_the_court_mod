@@ -2,6 +2,7 @@
 
 battle_report_event.9000 = {
 	hidden = yes
+	orphan = yes
 	scope = combat_side
 
 	immediate = {
