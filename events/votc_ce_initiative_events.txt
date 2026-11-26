@@ -75,6 +75,13 @@ votc_ce_initiative.1 = {
 		}
 		# Re-arm.
 		if = {
+			limit = { global_var:votc_ce_initiative_freq = 14 }
+			trigger_event = {
+				id = votc_ce_initiative.1
+				days = 14
+			}
+		}
+		else_if = {
 			limit = { global_var:votc_ce_initiative_freq = 30 }
 			trigger_event = {
 				id = votc_ce_initiative.1
@@ -98,7 +105,7 @@ votc_ce_initiative.1 = {
 		else = {
 			trigger_event = {
 				id = votc_ce_initiative.1
-				days = 365
+				days = 91
 			}
 		}
 	}
@@ -132,6 +139,10 @@ votc_ce_initiative.5 = {
 			votc_ce_initiative_letter_pick = yes
 		}
 		if = {
+			limit = { global_var:votc_ce_initiative_letter_freq = 30 }
+			trigger_event = { id = votc_ce_initiative.5 days = 30 }
+		}
+		else_if = {
 			limit = { global_var:votc_ce_initiative_letter_freq = 90 }
 			trigger_event = { id = votc_ce_initiative.5 days = 90 }
 		}
@@ -144,7 +155,7 @@ votc_ce_initiative.5 = {
 			trigger_event = { id = votc_ce_initiative.5 days = 45 }
 		}
 		else = {
-			trigger_event = { id = votc_ce_initiative.5 days = 365 }
+			trigger_event = { id = votc_ce_initiative.5 days = 90 }
 		}
 	}
 }
@@ -343,21 +354,21 @@ votc_ce_initiative.100 = {
 			limit = { NOT = { has_global_variable = votc_ce_initiative_freq } }
 			set_global_variable = {
 				name = votc_ce_initiative_freq
-				value = 182
+				value = 91
 			}
 		}
 		if = {
 			limit = { NOT = { has_global_variable = votc_ce_initiative_chance } }
 			set_global_variable = {
 				name = votc_ce_initiative_chance
-				value = 15
+				value = 30
 			}
 		}
 		if = {
 			limit = { NOT = { has_global_variable = votc_ce_initiative_letter_freq } }
 			set_global_variable = {
 				name = votc_ce_initiative_letter_freq
-				value = 182
+				value = 90
 			}
 		}
 	}
@@ -576,7 +587,7 @@ votc_ce_initiative.111 = {
 	immediate = {
 		set_global_variable = {
 			name = votc_ce_initiative_freq
-			value = 30
+				value = 14
 		}
 		trigger_event = votc_ce_initiative.110
 	}
@@ -588,9 +599,9 @@ votc_ce_initiative.112 = {
 	orphan = yes
 	immediate = {
 		set_global_variable = {
-			name = votc_ce_initiative_freq
-			value = 91
-		}
+				name = votc_ce_initiative_freq
+				value = 30
+			}
 		trigger_event = votc_ce_initiative.110
 	}
 }
@@ -602,7 +613,7 @@ votc_ce_initiative.113 = {
 	immediate = {
 		set_global_variable = {
 			name = votc_ce_initiative_freq
-			value = 182
+				value = 91
 		}
 		trigger_event = votc_ce_initiative.110
 	}
@@ -615,7 +626,7 @@ votc_ce_initiative.114 = {
 	immediate = {
 		set_global_variable = {
 			name = votc_ce_initiative_freq
-			value = 365
+				value = 182
 		}
 		trigger_event = votc_ce_initiative.110
 	}
@@ -659,7 +670,7 @@ votc_ce_initiative.121 = {
 	immediate = {
 		set_global_variable = {
 			name = votc_ce_initiative_chance
-			value = 5
+			value = 15
 		}
 		trigger_event = votc_ce_initiative.120
 	}
@@ -672,7 +683,7 @@ votc_ce_initiative.122 = {
 	immediate = {
 		set_global_variable = {
 			name = votc_ce_initiative_chance
-			value = 15
+				value = 30
 		}
 		trigger_event = votc_ce_initiative.120
 	}
@@ -685,7 +696,7 @@ votc_ce_initiative.123 = {
 	immediate = {
 		set_global_variable = {
 			name = votc_ce_initiative_chance
-			value = 30
+				value = 50
 		}
 		trigger_event = votc_ce_initiative.120
 	}
@@ -942,11 +953,11 @@ votc_ce_initiative.192 = {
 		remove_global_variable = votc_ce_initiative_off
 		set_global_variable = {
 			name = votc_ce_initiative_freq
-			value = 365
+				value = 182
 		}
 		set_global_variable = {
 			name = votc_ce_initiative_chance
-			value = 5
+				value = 15
 		}
 		trigger_event = votc_ce_initiative.190
 	}
@@ -961,11 +972,11 @@ votc_ce_initiative.193 = {
 		remove_global_variable = votc_ce_initiative_off
 		set_global_variable = {
 			name = votc_ce_initiative_freq
-			value = 182
+				value = 91
 		}
 		set_global_variable = {
 			name = votc_ce_initiative_chance
-			value = 15
+				value = 30
 		}
 		trigger_event = votc_ce_initiative.190
 	}
@@ -980,11 +991,11 @@ votc_ce_initiative.194 = {
 		remove_global_variable = votc_ce_initiative_off
 		set_global_variable = {
 			name = votc_ce_initiative_freq
-			value = 30
+				value = 14
 		}
 		set_global_variable = {
 			name = votc_ce_initiative_chance
-			value = 30
+				value = 50
 		}
 		trigger_event = votc_ce_initiative.190
 	}
