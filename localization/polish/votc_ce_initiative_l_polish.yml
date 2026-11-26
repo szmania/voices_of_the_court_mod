@@ -69,7 +69,7 @@ votc_huixin_titlenpcltr:0 "List od [GetGlobalVariable('message_second_scope_npcl
  votc_ce_initiative_opt_letters_freq_high:0 "Wysoka"
  votc_ce_initiative_opt_letters_freq_max:0 "Maksymalna"
  votc_ce_initiative_opt_letters_freq_low_effect_desc:0 "Listy NPC około raz w roku; listy przychodzące rzadkie (25% szansy na kwartał, co najwyżej jeden na 360 dni)."
- votc_ce_initiative_opt_letters_freq_medium_effect_desc:0 "Listy NPC około dwa razy w roku; listy przychodzące sporadyczne (50% na kwartał, co najwyżej jeden na 180 dni)."
+ votc_ce_initiative_opt_letters_freq_medium_effect_desc:0 "Listy NPC około cztery razy w roku; listy przychodzące częste (80% na kwartał, co najwyżej jeden na 90 dni)."
  votc_ce_initiative_opt_letters_freq_high_effect_desc:0 "Listy NPC około co trzy miesiące; listy przychodzące częste (80% na kwartał, co najwyżej jeden na 90 dni)."
  votc_ce_initiative_opt_letters_freq_max_effect_desc:0 "Listy NPC około co 45 dni; listy przychodzące tak często, jak to możliwe (100% na kwartał, bez przerwy). Oba kanały dzielą kwartalny budżet listów."
 

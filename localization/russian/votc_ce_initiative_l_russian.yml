@@ -69,7 +69,7 @@ votc_huixin_titlenpcltr:0 "Письмо от [GetGlobalVariable('message_second_
  votc_ce_initiative_opt_letters_freq_high:0 "Высокая"
  votc_ce_initiative_opt_letters_freq_max:0 "Максимальная"
  votc_ce_initiative_opt_letters_freq_low_effect_desc:0 "Письма NPC примерно раз в год; входящие письма редки (25% шанс в квартал, не более одного за 360 дней)."
- votc_ce_initiative_opt_letters_freq_medium_effect_desc:0 "Письма NPC примерно два раза в год; входящие письма время от времени (50% в квартал, не более одного за 180 дней)."
+ votc_ce_initiative_opt_letters_freq_medium_effect_desc:0 "Письма NPC примерно четыре раза в год; входящие письма частые (80% в квартал, не более одного за 90 дней)."
  votc_ce_initiative_opt_letters_freq_high_effect_desc:0 "Письма NPC примерно раз в три месяца; входящие письма частые (80% в квартал, не более одного за 90 дней)."
  votc_ce_initiative_opt_letters_freq_max_effect_desc:0 "Письма NPC примерно каждые 45 дней; входящие письма так часто, как разрешено (100% в квартал, без перерыва). Оба канала делят квартальный бюджет писем."
 

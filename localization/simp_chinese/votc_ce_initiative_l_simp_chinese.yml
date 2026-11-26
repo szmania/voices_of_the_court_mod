@@ -69,7 +69,7 @@ votc_huixin_titlenpcltr:0 "来自[GetGlobalVariable('message_second_scope_npcltr
  votc_ce_initiative_opt_letters_freq_high:0 "高"
  votc_ce_initiative_opt_letters_freq_max:0 "最高"
  votc_ce_initiative_opt_letters_freq_low_effect_desc:0 "NPC信件约每年一次；来信较少（每季度25%概率，最多每360天一封）。"
- votc_ce_initiative_opt_letters_freq_medium_effect_desc:0 "NPC信件约每年两次；来信偶尔（每季度50%，最多每180天一封）。"
+ votc_ce_initiative_opt_letters_freq_medium_effect_desc:0 "NPC信件约每年四次；来信频繁（每季度80%，最多每90天一封）。"
  votc_ce_initiative_opt_letters_freq_high_effect_desc:0 "NPC信件约每三个月一次；来信频繁（每季度80%，最多每90天一封）。"
  votc_ce_initiative_opt_letters_freq_max_effect_desc:0 "NPC信件约每45天一次；来信尽可能频繁（每季度100%，无间隔）。两个渠道共享季度信件预算。"
 

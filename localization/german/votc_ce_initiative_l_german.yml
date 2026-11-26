@@ -69,7 +69,7 @@ votc_huixin_titlenpcltr:0 "Brief von [GetGlobalVariable('message_second_scope_np
  votc_ce_initiative_opt_letters_freq_high:0 "Hoch"
  votc_ce_initiative_opt_letters_freq_max:0 "Maximal"
  votc_ce_initiative_opt_letters_freq_low_effect_desc:0 "NSC-Briefe etwa einmal im Jahr; eingehende Briefe selten (25 % Chance pro Quartal, höchstens einer alle 360 Tage)."
- votc_ce_initiative_opt_letters_freq_medium_effect_desc:0 "NSC-Briefe etwa zweimal im Jahr; eingehende Briefe gelegentlich (50 % pro Quartal, höchstens einer alle 180 Tage)."
+ votc_ce_initiative_opt_letters_freq_medium_effect_desc:0 "NSC-Briefe etwa viermal im Jahr; eingehende Briefe häufig (80 % pro Quartal, höchstens einer alle 90 Tage)."
  votc_ce_initiative_opt_letters_freq_high_effect_desc:0 "NSC-Briefe etwa alle drei Monate; eingehende Briefe häufig (80 % pro Quartal, höchstens einer alle 90 Tage)."
  votc_ce_initiative_opt_letters_freq_max_effect_desc:0 "NSC-Briefe etwa alle 45 Tage; eingehende Briefe so oft wie erlaubt (100 % pro Quartal, ohne Pause). Beide Kanäle teilen sich das vierteljährliche Briefbudget."
 

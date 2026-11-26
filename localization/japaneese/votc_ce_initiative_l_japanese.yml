@@ -69,7 +69,7 @@ votc_huixin_titlenpcltr:0 "[GetGlobalVariable('message_second_scope_npcltr').Cha
  votc_ce_initiative_opt_letters_freq_high:0 "高"
  votc_ce_initiative_opt_letters_freq_max:0 "最大"
  votc_ce_initiative_opt_letters_freq_low_effect_desc:0 "NPCの手紙は約1年に1回。届く手紙はまれ（四半期ごとに25%の確率、最大360日に1通）。"
- votc_ce_initiative_opt_letters_freq_medium_effect_desc:0 "NPCの手紙は約1年に2回。届く手紙はときどき（四半期ごとに50%、最大180日に1通）。"
+ votc_ce_initiative_opt_letters_freq_medium_effect_desc:0 "NPCの手紙は約1年に4回。届く手紙は頻繁（四半期ごとに80%、最大90日に1通）。"
  votc_ce_initiative_opt_letters_freq_high_effect_desc:0 "NPCの手紙は約3ヶ月に1回。届く手紙は頻繁（四半期ごとに80%、最大90日に1通）。"
  votc_ce_initiative_opt_letters_freq_max_effect_desc:0 "NPCの手紙は約45日に1回。届く手紙は許される限り頻繁（四半期ごとに100%、間隔なし）。両方のチャンネルは四半期の手紙予算を共有します。"
 

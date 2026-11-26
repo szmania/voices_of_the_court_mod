@@ -69,7 +69,7 @@ votc_huixin_titlenpcltr:0 "Carta de [GetGlobalVariable('message_second_scope_npc
  votc_ce_initiative_opt_letters_freq_high:0 "Alta"
  votc_ce_initiative_opt_letters_freq_max:0 "Máxima"
  votc_ce_initiative_opt_letters_freq_low_effect_desc:0 "Cartas de PNJ aproximadamente una vez al año; cartas entrantes raras (25% de probabilidad por trimestre, como máximo una cada 360 días)."
- votc_ce_initiative_opt_letters_freq_medium_effect_desc:0 "Cartas de PNJ aproximadamente dos veces al año; cartas entrantes ocasionales (50% por trimestre, como máximo una cada 180 días)."
+ votc_ce_initiative_opt_letters_freq_medium_effect_desc:0 "Cartas de PNJ aproximadamente cuatro veces al año; cartas entrantes frecuentes (80% por trimestre, como máximo una cada 90 días)."
  votc_ce_initiative_opt_letters_freq_high_effect_desc:0 "Cartas de PNJ aproximadamente cada tres meses; cartas entrantes frecuentes (80% por trimestre, como máximo una cada 90 días)."
  votc_ce_initiative_opt_letters_freq_max_effect_desc:0 "Cartas de PNJ aproximadamente cada 45 días; cartas entrantes tan a menudo como se permita (100% por trimestre, sin pausa). Ambos canales comparten el presupuesto trimestral de cartas."
 

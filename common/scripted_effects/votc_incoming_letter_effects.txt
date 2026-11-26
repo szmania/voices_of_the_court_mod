@@ -2560,28 +2560,28 @@ votc_incoming_letters_apply_default_settings_effect = {
 		limit = { NOT = { has_variable = votc_incoming_letters_frequency } }
 		set_variable = {
 			name = votc_incoming_letters_frequency
-			value = 2
+			value = 3
 		}
 	}
 	if = {
 		limit = { NOT = { has_variable = votc_incoming_letters_event_frequency } }
 		set_variable = {
 			name = votc_incoming_letters_event_frequency
-			value = 2
+			value = 3
 		}
 	}
 	if = {
 		limit = { NOT = { has_variable = votc_incoming_letters_family_frequency } }
 		set_variable = {
 			name = votc_incoming_letters_family_frequency
-			value = 2
+			value = 3
 		}
 	}
 	if = {
 		limit = { NOT = { has_variable = votc_incoming_letters_poetry_frequency } }
 		set_variable = {
 			name = votc_incoming_letters_poetry_frequency
-			value = 2
+			value = 3
 		}
 	}
 }

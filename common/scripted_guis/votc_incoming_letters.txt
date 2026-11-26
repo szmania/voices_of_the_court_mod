@@ -76,11 +76,11 @@ votc_incoming_letters_unified_medium_sgui = {
 	effect = {
 		set_global_variable = {
 			name = votc_ce_initiative_letter_freq
-			value = 182
+			value = 90
 		}
 		set_variable = {
 			name = votc_incoming_letters_frequency
-			value = 2
+			value = 3
 		}
 	}
 }

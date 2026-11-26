@@ -69,7 +69,7 @@ votc_huixin_titlenpcltr:0 "Lettre de [GetGlobalVariable('message_second_scope_np
  votc_ce_initiative_opt_letters_freq_high:0 "Élevée"
  votc_ce_initiative_opt_letters_freq_max:0 "Maximale"
  votc_ce_initiative_opt_letters_freq_low_effect_desc:0 "Lettres de PNJ environ une fois par an ; lettres entrantes rares (25 % de chance par trimestre, au plus une tous les 360 jours)."
- votc_ce_initiative_opt_letters_freq_medium_effect_desc:0 "Lettres de PNJ environ deux fois par an ; lettres entrantes occasionnelles (50 % par trimestre, au plus une tous les 180 jours)."
+ votc_ce_initiative_opt_letters_freq_medium_effect_desc:0 "Lettres de PNJ environ quatre fois par an ; lettres entrantes fréquentes (80 % par trimestre, au plus une tous les 90 jours)."
  votc_ce_initiative_opt_letters_freq_high_effect_desc:0 "Lettres de PNJ environ tous les trois mois ; lettres entrantes fréquentes (80 % par trimestre, au plus une tous les 90 jours)."
  votc_ce_initiative_opt_letters_freq_max_effect_desc:0 "Lettres de PNJ environ tous les 45 jours ; lettres entrantes aussi souvent que permis (100 % par trimestre, sans délai). Les deux canaux partagent le budget trimestriel de lettres."
 

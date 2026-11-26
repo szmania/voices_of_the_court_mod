@@ -69,7 +69,7 @@ votc_huixin_titlenpcltr:0 "[GetGlobalVariable('message_second_scope_npcltr').Cha
  votc_ce_initiative_opt_letters_freq_high:0 "높음"
  votc_ce_initiative_opt_letters_freq_max:0 "최대"
  votc_ce_initiative_opt_letters_freq_low_effect_desc:0 "NPC 편지 약 1년에 한 번; 도착 편지 드묾 (분기당 25% 확률, 최대 360일에 한 통)."
- votc_ce_initiative_opt_letters_freq_medium_effect_desc:0 "NPC 편지 약 1년에 두 번; 도착 편지 가끔 (분기당 50%, 최대 180일에 한 통)."
+ votc_ce_initiative_opt_letters_freq_medium_effect_desc:0 "NPC 편지 약 1년에 네 번; 도착 편지 잦음 (분기당 80%, 최대 90일에 한 통)."
  votc_ce_initiative_opt_letters_freq_high_effect_desc:0 "NPC 편지 약 3개월에 한 번; 도착 편지 잦음 (분기당 80%, 최대 90일에 한 통)."
  votc_ce_initiative_opt_letters_freq_max_effect_desc:0 "NPC 편지 약 45일에 한 번; 도착 편지 허용 범위 내 최대 (분기당 100%, 간격 없음). 두 채널은 분기별 편지 예산을 공유합니다."
 
