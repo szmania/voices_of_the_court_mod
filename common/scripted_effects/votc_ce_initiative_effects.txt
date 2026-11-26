@@ -32,15 +32,15 @@ votc_ce_initiative_bootstrap_char = {
 		}
 		if = {
 			limit = { NOT = { has_global_variable = votc_ce_initiative_freq } }
-			set_global_variable = { name = votc_ce_initiative_freq value = 182 }
+set_global_variable = { name = votc_ce_initiative_freq value = 91 }
 		}
 		if = {
 			limit = { NOT = { has_global_variable = votc_ce_initiative_chance } }
-			set_global_variable = { name = votc_ce_initiative_chance value = 15 }
+set_global_variable = { name = votc_ce_initiative_chance value = 30 }
 		}
 		if = {
 			limit = { NOT = { has_global_variable = votc_ce_initiative_letter_freq } }
-			set_global_variable = { name = votc_ce_initiative_letter_freq value = 182 }
+set_global_variable = { name = votc_ce_initiative_letter_freq value = 90 }
 		}
 		# VOTC-194 §17: ongoing-save default-on for incoming letters.  New
 		# campaigns are covered by the game-start hook (votc_game_start_init_relay);
@@ -58,7 +58,7 @@ votc_ce_initiative_bootstrap_char = {
 		# per quarter from both systems combined.
 		if = {
 			limit = { NOT = { has_global_variable = votc_letter_quarter_cap } }
-			set_global_variable = { name = votc_letter_quarter_cap value = 2 }
+\t\t\tset_global_variable = { name = votc_letter_quarter_cap value = 4 }
 		}
 		# VOTC-194: keep the rolling quarter counter alive on ongoing saves -
 		# the quarterly watchdog re-seeds it whenever the 91-day expiry lapses
