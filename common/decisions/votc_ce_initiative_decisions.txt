@@ -32,21 +32,21 @@ votc_ce_initiative_settings_decision = {
 			limit = { NOT = { has_global_variable = votc_ce_initiative_freq } }
 			set_global_variable = {
 				name = votc_ce_initiative_freq
-				value = 182
+				value = 91
 			}
 		}
 		if = {
 			limit = { NOT = { has_global_variable = votc_ce_initiative_chance } }
 			set_global_variable = {
 				name = votc_ce_initiative_chance
-				value = 15
+				value = 30
 			}
 		}
 		if = {
 			limit = { NOT = { has_global_variable = votc_ce_initiative_letter_freq } }
 			set_global_variable = {
 				name = votc_ce_initiative_letter_freq
-				value = 182
+				value = 90
 			}
 		}
 		trigger_event = votc_ce_initiative.100

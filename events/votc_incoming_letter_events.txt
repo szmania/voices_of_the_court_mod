@@ -1,4 +1,4 @@
-﻿namespace = votc_incoming_letter_event
+namespace = votc_incoming_letter_event
 
 ##
 ## 0001 delayed quarterly selection event (NPC-initiated letters)
@@ -35,13 +35,13 @@ votc_incoming_letter_event.0001 = {
 		# the local player (trigger already gates is_ai = no).
 		debug_log = "VOTC:INCOMING_LETTER/;/quarterly"
 
-		# Default: 50% chance to attempt a letter this quarter. The player can
-		# select 25% (low), 80% (high), or 100% (maximum) in the HUD panel.
+		# Default: 80% chance to attempt a letter this quarter. The player can
+		# select 50% (low), 100% (high), or 100% (maximum) in the HUD panel.
 		random_list = {
-			50 = {
+			80 = {
 				modifier = {
 					scope:actor = { var:votc_incoming_letters_frequency = 1 }
-					factor = 0.5
+					factor = 0.375
 				}
 				modifier = {
 					scope:actor = { var:votc_incoming_letters_frequency = 3 }
@@ -309,14 +309,14 @@ votc_incoming_letter_event.0001 = {
 					}
 				}
 			}
-			50 = {
+			20 = {
 				modifier = {
 					scope:actor = { var:votc_incoming_letters_frequency = 1 }
 					factor = 1.5
 				}
 				modifier = {
 					scope:actor = { var:votc_incoming_letters_frequency = 3 }
-					factor = 0.4
+					factor = 0
 				}
 				modifier = {
 					scope:actor = { var:votc_incoming_letters_frequency = 4 }
@@ -394,10 +394,10 @@ votc_incoming_letter_event.0013 = {
 		save_scope_as = actor
 
 		random_list = {
-			50 = {
+			80 = {
 				modifier = {
 					scope:actor = { var:votc_incoming_letters_family_frequency = 1 }
-					factor = 0.5
+					factor = 0.375
 				}
 				modifier = {
 					scope:actor = { var:votc_incoming_letters_family_frequency = 3 }
@@ -419,14 +419,14 @@ votc_incoming_letter_event.0013 = {
 					debug_log = "VOTC:INCOMING_LETTER/;/family/;/skipped/;/no_family"
 				}
 			}
-			50 = {
+			20 = {
 				modifier = {
 					scope:actor = { var:votc_incoming_letters_family_frequency = 1 }
 					factor = 1.5
 				}
 				modifier = {
 					scope:actor = { var:votc_incoming_letters_family_frequency = 3 }
-					factor = 0.4
+					factor = 0
 				}
 				modifier = {
 					scope:actor = { var:votc_incoming_letters_family_frequency = 4 }
@@ -479,10 +479,10 @@ votc_incoming_letter_event.0018 = {
 		save_scope_as = actor
 
 		random_list = {
-			50 = {
+			80 = {
 				modifier = {
 					scope:actor = { var:votc_incoming_letters_poetry_frequency = 1 }
-					factor = 0.5
+					factor = 0.375
 				}
 				modifier = {
 					scope:actor = { var:votc_incoming_letters_poetry_frequency = 3 }
@@ -504,14 +504,14 @@ votc_incoming_letter_event.0018 = {
 					debug_log = "VOTC:INCOMING_LETTER/;/poetry/;/skipped/;/no_author"
 				}
 			}
-			50 = {
+			20 = {
 				modifier = {
 					scope:actor = { var:votc_incoming_letters_poetry_frequency = 1 }
 					factor = 1.5
 				}
 				modifier = {
 					scope:actor = { var:votc_incoming_letters_poetry_frequency = 3 }
-					factor = 0.4
+					factor = 0
 				}
 				modifier = {
 					scope:actor = { var:votc_incoming_letters_poetry_frequency = 4 }
@@ -543,16 +543,16 @@ votc_incoming_letter_event.0002 = {
 		# ROOT is the local player (army owner). Save it as scope:actor.
 		save_scope_as = actor
 
-		# Default: 15% chance to attempt a siege report this army-monthly pulse.
+		# Default: 30% chance to attempt a siege report this army-monthly pulse.
 		random_list = {
-			15 = {
+			30 = {
 				modifier = {
 					scope:actor = { var:votc_incoming_letters_event_frequency = 1 }
 					factor = 0.33
 				}
 				modifier = {
 					scope:actor = { var:votc_incoming_letters_event_frequency = 3 }
-					factor = 2
+					factor = 1.5
 				}
 				modifier = {
 					scope:actor = { var:votc_incoming_letters_event_frequency = 4 }
@@ -594,7 +594,7 @@ votc_incoming_letter_event.0002 = {
 					debug_log = "VOTC:INCOMING_LETTER/;/siege/;/skipped/;/not_ready"
 				}
 			}
-			85 = {
+			70 = {
 				modifier = {
 					scope:actor = { var:votc_incoming_letters_event_frequency = 1 }
 					factor = 1.12
@@ -651,16 +651,16 @@ votc_incoming_letter_event.0003 = {
 				# Save the player as scope:actor.
 				save_scope_as = actor
 
-				# Default: 35% chance to actually send a lost-holding letter.
+				# Default: 60% chance to actually send a lost-holding letter.
 				random_list = {
-					35 = {
+					60 = {
 						modifier = {
 							scope:actor = { var:votc_incoming_letters_event_frequency = 1 }
-							factor = 0.43
+							factor = 0.25
 						}
 						modifier = {
 							scope:actor = { var:votc_incoming_letters_event_frequency = 3 }
-							factor = 1.71
+							factor = 1.17
 						}
 						modifier = {
 							scope:actor = { var:votc_incoming_letters_event_frequency = 4 }
@@ -690,7 +690,7 @@ votc_incoming_letter_event.0003 = {
 							debug_log = "VOTC:INCOMING_LETTER/;/lost_holding/;/skipped/;/not_ready"
 						}
 					}
-					65 = {
+					40 = {
 						modifier = {
 							scope:actor = { var:votc_incoming_letters_event_frequency = 1 }
 							factor = 1.31
