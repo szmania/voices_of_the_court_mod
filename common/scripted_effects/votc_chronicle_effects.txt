@@ -2,7 +2,7 @@
 #
 # Request ID generation: 28-bit non-zero value stored in a global variable
 # so data-binding expressions in event desc localization can reference it.
-# Mirrors votc_generate_battle_delivery_id_effect but uses a global scope.
+# Uses a global scope (the battle delivery id variant was removed as dead code).
 
 votc_append_chronicle_request_id_bit_effect = {
 	change_global_variable = {

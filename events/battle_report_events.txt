@@ -553,6 +553,11 @@ battle_report_event.9000 = {
 			}
 			else = {
 				debug_log = "VOTC:BATTLE_REPORT/;/skipped/;/no_player/;/[GetCurrentDate.GetStringShort]"
+				# Diagnostic: log participant IDs so future sessions can distinguish
+				# a genuine AI-vs-AI battle from a trigger scope bug.
+				debug_log = "VOTC:BATTLE_REPORT/;/no_player_detail/;/winner=[side_primary_participant.Char.GetID]/;/loser=[enemy_side.side_primary_participant.Char.GetID]"
+				side_commander ?= { debug_log = "VOTC:BATTLE_REPORT/;/no_player_detail/;/winner_cmdr=[THIS.Char.GetID]" }
+				enemy_side.side_commander ?= { debug_log = "VOTC:BATTLE_REPORT/;/no_player_detail/;/loser_cmdr=[THIS.Char.GetID]" }
 			}
 		}
 		else = {

@@ -44,11 +44,8 @@ votc_chronicle_event.9003 = {
 	trigger = { is_ai = no }
 	title = votc_chronicle_event.9003.title
 	desc = votc_chronicle_event.9003.desc
-	theme = realm
-	widget = {
-		gui = "event_window_widget_talk_clear"
-		container = "custom_widgets_container"
-	}
+	theme = clipboard_transfer_event_theme
+	window = votc_chronicle_token
 }
 
 # Clipboard transfer event for manual (HUD button) trigger.
@@ -59,9 +56,6 @@ votc_chronicle_event.9004 = {
 	trigger = { is_ai = no }
 	title = votc_chronicle_event.9004.title
 	desc = votc_chronicle_event.9004.desc
-	theme = realm
-	widget = {
-		gui = "event_window_widget_talk_clear"
-		container = "custom_widgets_container"
-	}
+	theme = clipboard_transfer_event_theme
+	window = votc_chronicle_token
 }

@@ -1,0 +1,34 @@
+#==========================================================================
+#  VOTC Chronicle - invisible clipboard-token event window
+#
+#  Used by votc_chronicle_event.9003 (quarterly/yearly tick) and .9004
+#  (manual HUD manager). Both events carry a 25-field VOTC:CHRONICLE_* payload
+#  in their desc; the _copy state calls EventWindowData.CopyToClipboard so the
+#  desktop app picks it up. The 1x1 tutorial-layer window never renders
+#  anything visible, eliminating the quarterly/yearly window flash.
+#
+#  Pattern mirrors votc_whisper_token.gui / votc_incoming_letter_token.gui.
+#==========================================================================
+
+window = {
+	name = "votc_chronicle_token"
+	gfxtype = windowgfx
+	parentanchor = top|right
+	layer = tutorial
+	allow_outside = yes
+	size = { 1 1 }
+	position = { 0 0 }
+
+	datacontext = "[EventWindow.AccessEventWindowData]"
+
+	state = {
+		name = _copy
+		trigger_on_create = yes
+		on_finish = "[EventWindowData.CopyToClipboard]"
+	}
+
+	hbox = {
+		size = { 1 1 }
+		alpha = 0
+	}
+}

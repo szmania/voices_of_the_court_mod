@@ -292,62 +292,6 @@ votc_prepare_checkpoint_advance_effect = {
 	debug_log = "VOTC:TIMELINE/;/snapshot/;/2/;/1/;/[THIS.Char.GetID]/;/$SOURCE$/;/[THIS.Var('votc_checkpoint_epoch').GetValue|0]/;/[THIS.Var('votc_timeline_node_a').GetValue|0]/;/[THIS.Var('votc_timeline_node_b').GetValue|0]/;/[THIS.Var('votc_timeline_parent_a').GetValue|0]/;/[THIS.Var('votc_timeline_parent_b').GetValue|0]/;/[THIS.Var('votc_checkpoint_token').GetValue|0]/;/[THIS.Var('votc_checkpoint_pending_token').GetValue|0]"
 }
 
-# Build a 28-bit non-zero battle delivery id from CK3's seeded random
-# effect. The id is per-battle occurrence evidence (like the letter
-# delivery id), scoped to the slot it was allocated for. It is logged in
-# the battle snapshot so the app can use it as the requestKey component
-# (§9.3 battle contract: requestKey = slot + battleDeliveryId, NOT the
-# facts signature). The id is stored on votc_battle_report_delivery_id
-# so the slot setup effect can copy it into the per-slot variable before
-# the common logs effect emits the snapshot.
-votc_append_battle_delivery_id_bit_effect = {
-	change_variable = {
-		name = votc_battle_report_delivery_id
-		multiply = 2
-	}
-	random = {
-		chance = 50
-		change_variable = {
-			name = votc_battle_report_delivery_id
-			add = 1
-		}
-	}
-}
-
-votc_generate_battle_delivery_id_effect = {
-	# Start at one so every generated id is non-zero even if all random bits
-	# are zero. 28 appended bits yield 2^28 distinct positive values, matching
-	# the checkpoint token strength.
-	set_variable = { name = votc_battle_report_delivery_id value = 1 }
-	votc_append_battle_delivery_id_bit_effect = yes
-	votc_append_battle_delivery_id_bit_effect = yes
-	votc_append_battle_delivery_id_bit_effect = yes
-	votc_append_battle_delivery_id_bit_effect = yes
-	votc_append_battle_delivery_id_bit_effect = yes
-	votc_append_battle_delivery_id_bit_effect = yes
-	votc_append_battle_delivery_id_bit_effect = yes
-	votc_append_battle_delivery_id_bit_effect = yes
-	votc_append_battle_delivery_id_bit_effect = yes
-	votc_append_battle_delivery_id_bit_effect = yes
-	votc_append_battle_delivery_id_bit_effect = yes
-	votc_append_battle_delivery_id_bit_effect = yes
-	votc_append_battle_delivery_id_bit_effect = yes
-	votc_append_battle_delivery_id_bit_effect = yes
-	votc_append_battle_delivery_id_bit_effect = yes
-	votc_append_battle_delivery_id_bit_effect = yes
-	votc_append_battle_delivery_id_bit_effect = yes
-	votc_append_battle_delivery_id_bit_effect = yes
-	votc_append_battle_delivery_id_bit_effect = yes
-	votc_append_battle_delivery_id_bit_effect = yes
-	votc_append_battle_delivery_id_bit_effect = yes
-	votc_append_battle_delivery_id_bit_effect = yes
-	votc_append_battle_delivery_id_bit_effect = yes
-	votc_append_battle_delivery_id_bit_effect = yes
-	votc_append_battle_delivery_id_bit_effect = yes
-	votc_append_battle_delivery_id_bit_effect = yes
-	votc_append_battle_delivery_id_bit_effect = yes
-	votc_append_battle_delivery_id_bit_effect = yes
-}
 
 # [2CE 标记] 当前 2CE 内没有任何调用方，effect 保留仅为与 mod1 逐行对应，降低后续合并成本。
 # trigger_event 指向的 hmd_event.9004 目前仅在 mod1 的 events/hmd_events.txt 中定义；

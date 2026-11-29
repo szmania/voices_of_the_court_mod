@@ -38,6 +38,10 @@ If the dialog box still does not appear after installing and enabling the locali
 **Solution**:
 Save it as a separate file in the `custom` folder.
 
+## Battle Reports
+
+Battle reports are generated after player-involved battles. Delivery is intentionally delayed: a courier-distance model sets the delay, with a **minimum of 30 in-game days** after the battle before the report arrives. Distant battlefields produce longer delays. This is by design — the delay gives the backend time to generate the report text.
+
 ## License and Attribution
 
 ### Mod Information
