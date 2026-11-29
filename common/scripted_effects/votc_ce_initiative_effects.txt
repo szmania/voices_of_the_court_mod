@@ -233,9 +233,17 @@ votc_ce_initiative_try = {
 			limit = { global_var:votc_ce_initiative_chance = 30 }
 			random = { chance = 30 votc_ce_initiative_launch = yes }
 		}
+		else_if = {
+			limit = { global_var:votc_ce_initiative_chance = 50 }
+			random = { chance = 50 votc_ce_initiative_launch = yes }
+		}
+		else_if = {
+			limit = { global_var:votc_ce_initiative_chance = 80 }
+			random = { chance = 80 votc_ce_initiative_launch = yes }
+		}
 		else = {
-			random = { chance = 15 votc_ce_initiative_launch = yes }
-	}
+			random = { chance = 30 votc_ce_initiative_launch = yes }
+		}
 	}
 	# VOTC-194 §57.3.1: name the exact blocked gate so a silent no-fire is
 	# diagnosable from debug.log instead of guesswork.
@@ -249,16 +257,6 @@ votc_ce_initiative_try = {
 			limit = { exists = global_var:votc_ce_initiative_player }
 			debug_log = "VOTC_CE_INIT: gate fail - an invitation is already pending"
 		}
-		if = {
-			limit = { has_global_variable = votc_ce_initiative_off }
-			debug_log = "VOTC_CE_INIT: gate fail - feature disabled (votc_ce_initiative_off)"
-		}
-		if = {
-			limit = { is_imprisoned = yes }
-			debug_log = "VOTC_CE_INIT: gate fail - the player is imprisoned"
-		}
-		if = {
-			limit = { is_travelling = yes }
 			debug_log = "VOTC_CE_INIT: gate fail - the player is travelling"
 		}
 	}
