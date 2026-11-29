@@ -643,16 +643,24 @@ votc_ce_initiative.120 = {
 	window = character_event
 
 	option = {
-		name = votc_ce_initiative_opt_chance_l
+		name = votc_ce_initiative_opt_chance_lowest
 		trigger_event = votc_ce_initiative.121
 	}
 	option = {
-		name = votc_ce_initiative_opt_chance_m
+		name = votc_ce_initiative_opt_chance_l
 		trigger_event = votc_ce_initiative.122
 	}
 	option = {
-		name = votc_ce_initiative_opt_chance_h
+		name = votc_ce_initiative_opt_chance_m
 		trigger_event = votc_ce_initiative.123
+	}
+	option = {
+		name = votc_ce_initiative_opt_chance_h
+		trigger_event = votc_ce_initiative.124
+	}
+	option = {
+		name = votc_ce_initiative_opt_chance_highest
+		trigger_event = votc_ce_initiative.125
 	}
 	option = {
 		name = votc_ce_initiative_opt_back
@@ -670,7 +678,7 @@ votc_ce_initiative.121 = {
 	immediate = {
 		set_global_variable = {
 			name = votc_ce_initiative_chance
-			value = 15
+			value = 5
 		}
 		trigger_event = votc_ce_initiative.120
 	}
@@ -683,13 +691,39 @@ votc_ce_initiative.122 = {
 	immediate = {
 		set_global_variable = {
 			name = votc_ce_initiative_chance
-				value = 30
+			value = 15
 		}
 		trigger_event = votc_ce_initiative.120
 	}
 }
 
 votc_ce_initiative.123 = {
+	type = character_event
+	hidden = yes
+	orphan = yes
+	immediate = {
+		set_global_variable = {
+			name = votc_ce_initiative_chance
+			value = 30
+		}
+		trigger_event = votc_ce_initiative.120
+	}
+}
+
+votc_ce_initiative.124 = {
+	type = character_event
+	hidden = yes
+	orphan = yes
+	immediate = {
+		set_global_variable = {
+			name = votc_ce_initiative_chance
+			value = 50
+		}
+		trigger_event = votc_ce_initiative.120
+	}
+}
+
+votc_ce_initiative.125 = {
 	type = character_event
 	hidden = yes
 	orphan = yes
