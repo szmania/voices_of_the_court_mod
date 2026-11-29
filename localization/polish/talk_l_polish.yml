@@ -287,7 +287,7 @@ votc_incoming_letter_title6:0 "Letter from [GetGlobalVariable('votc_incoming_let
 votc_incoming_letter_title7:0 "Family letter from [GetGlobalVariable('votc_incoming_letter_sender_7').Char.GetTitledFirstName]"
 votc_incoming_letter_title8:0 "A poem for you from [GetGlobalVariable('votc_incoming_letter_sender_8').Char.GetTitledFirstName]"
 votc_incoming_letter_arrival_desc:0 " "
-votc_incoming_letter_fallback_desc:0 "VOTC could not generate this incoming letter. Please check the desktop app and debug.log."
+votc_incoming_letter_fallback_desc:0 "VOTC-CE could not generate this incoming letter. Please check the desktop app and debug.log."
 votc_incoming_letters_settings_title:0 "Incoming Letter & Battle Report Settings"
 votc_incoming_letters_settings_desc:0 "Regular, close-family and poetry letters each have an independent frequency. Family and poetry letters also use dedicated slots and cooldowns. The final setting controls siege and lost-holding checks; battle reports can also be toggled above."
 votc_incoming_letters_family_frequency_heading:0 "Close-Family Letter Frequency"
