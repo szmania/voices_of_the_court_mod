@@ -32,15 +32,15 @@ votc_ce_initiative_bootstrap_char = {
 		}
 		if = {
 			limit = { NOT = { has_global_variable = votc_ce_initiative_freq } }
-			set_global_variable = { name = votc_ce_initiative_freq value = 182 }
+set_global_variable = { name = votc_ce_initiative_freq value = 91 }
 		}
 		if = {
 			limit = { NOT = { has_global_variable = votc_ce_initiative_chance } }
-			set_global_variable = { name = votc_ce_initiative_chance value = 15 }
+set_global_variable = { name = votc_ce_initiative_chance value = 30 }
 		}
 		if = {
 			limit = { NOT = { has_global_variable = votc_ce_initiative_letter_freq } }
-			set_global_variable = { name = votc_ce_initiative_letter_freq value = 182 }
+set_global_variable = { name = votc_ce_initiative_letter_freq value = 90 }
 		}
 		# VOTC-194 §17: ongoing-save default-on for incoming letters.  New
 		# campaigns are covered by the game-start hook (votc_game_start_init_relay);
@@ -58,7 +58,7 @@ votc_ce_initiative_bootstrap_char = {
 		# per quarter from both systems combined.
 		if = {
 			limit = { NOT = { has_global_variable = votc_letter_quarter_cap } }
-			set_global_variable = { name = votc_letter_quarter_cap value = 2 }
+\t\t\tset_global_variable = { name = votc_letter_quarter_cap value = 4 }
 		}
 		# VOTC-194: keep the rolling quarter counter alive on ongoing saves -
 		# the quarterly watchdog re-seeds it whenever the 91-day expiry lapses
@@ -233,9 +233,17 @@ votc_ce_initiative_try = {
 			limit = { global_var:votc_ce_initiative_chance = 30 }
 			random = { chance = 30 votc_ce_initiative_launch = yes }
 		}
+		else_if = {
+			limit = { global_var:votc_ce_initiative_chance = 50 }
+			random = { chance = 50 votc_ce_initiative_launch = yes }
+		}
+		else_if = {
+			limit = { global_var:votc_ce_initiative_chance = 80 }
+			random = { chance = 80 votc_ce_initiative_launch = yes }
+		}
 		else = {
-			random = { chance = 15 votc_ce_initiative_launch = yes }
-	}
+			random = { chance = 30 votc_ce_initiative_launch = yes }
+		}
 	}
 	# VOTC-194 §57.3.1: name the exact blocked gate so a silent no-fire is
 	# diagnosable from debug.log instead of guesswork.
@@ -249,16 +257,6 @@ votc_ce_initiative_try = {
 			limit = { exists = global_var:votc_ce_initiative_player }
 			debug_log = "VOTC_CE_INIT: gate fail - an invitation is already pending"
 		}
-		if = {
-			limit = { has_global_variable = votc_ce_initiative_off }
-			debug_log = "VOTC_CE_INIT: gate fail - feature disabled (votc_ce_initiative_off)"
-		}
-		if = {
-			limit = { is_imprisoned = yes }
-			debug_log = "VOTC_CE_INIT: gate fail - the player is imprisoned"
-		}
-		if = {
-			limit = { is_travelling = yes }
 			debug_log = "VOTC_CE_INIT: gate fail - the player is travelling"
 		}
 	}
