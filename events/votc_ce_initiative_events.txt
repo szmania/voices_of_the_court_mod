@@ -18,6 +18,8 @@
 #   .110   interval page      .111 / .112 / .113 / .114
 #   .120   probability page   .121 / .122 / .123 / .124 / .125
 #   .130   test now (talk)
+#   .174   write one right now
+#   .180   letter tools page (clear/details/test/release; toggle+frequency live in votc_incoming_letters_window.gui; test also in the window)
 #   .186   hidden  clear every pending incoming-letter slot (VOTC-194 14.3.2)
 #   .190   AI-conversation presets page (VOTC-194 14.2.1)
 #   .191-.194 hidden  AI-conversation preset setters (VOTC-194 14.2.2)
@@ -725,6 +727,7 @@ votc_ce_initiative.125 = {
 	hidden = yes
 	orphan = yes
 	immediate = {
+		set_global_variable = {
 			name = votc_ce_initiative_chance
 			value = 80
 		}
