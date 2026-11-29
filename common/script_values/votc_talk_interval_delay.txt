@@ -1,0 +1,19 @@
+﻿# Talk (NPC initiative) heartbeat re-arm delay.
+#
+# Reads the user-configured talk interval global (votc_ce_initiative_freq,
+# one of 30/91/182/365 set by the interval page .111-.114 and the AI
+# conversation presets .191-.194) and floors it at 30 days, matching the
+# mod-wide 30-day minimum (cf. common/script_values/votc_battle_report_delay.txt
+# and letter_delay.txt). The floor guarantees the effective talk cadence can
+# never drop below the user-facing "Monthly (30 Days)" setting, even if the
+# global is missing or holds an out-of-range value. Falls back to the 91-day
+# quarterly default when the global is not set yet.
+
+votc_talk_interval_delay = {
+	value = 91
+	if = {
+		limit = { has_global_variable = votc_ce_initiative_freq }
+		value = global_var:votc_ce_initiative_freq
+	}
+	min = 30
+}

@@ -568,9 +568,15 @@ battle_report_event.9000 = {
 
 battle_report_event.9001 = {
 	type = character_event
+	hidden = yes
+	orphan = yes
 	title = "aha"
 	theme = clipboard_transfer_event_theme
 	desc = battle_report_event.9001.desc
+	option = {
+		name = "continue"
+		tooltip = "tooltip_continue"
+	}
 	widget = {
 		gui = "event_window_widget_talk_clear"
 		container = "custom_widgets_container"
