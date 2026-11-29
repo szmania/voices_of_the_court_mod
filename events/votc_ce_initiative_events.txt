@@ -72,40 +72,12 @@ votc_ce_initiative.1 = {
 			value = 0
 			days = 91
 		}
-		# Re-arm.
-		if = {
-			limit = { global_var:votc_ce_initiative_freq = 14 }
-			trigger_event = {
-				id = votc_ce_initiative.1
-				days = 14
-			}
-		}
-		else_if = {
-			limit = { global_var:votc_ce_initiative_freq = 30 }
-			trigger_event = {
-				id = votc_ce_initiative.1
-				days = 30
-			}
-		}
-		else_if = {
-			limit = { global_var:votc_ce_initiative_freq = 91 }
-			trigger_event = {
-				id = votc_ce_initiative.1
-				days = 91
-			}
-		}
-		else_if = {
-			limit = { global_var:votc_ce_initiative_freq = 182 }
-			trigger_event = {
-				id = votc_ce_initiative.1
-				days = 182
-			}
-		}
-		else = {
-			trigger_event = {
-				id = votc_ce_initiative.1
-				days = 91
-			}
+		# Re-arm. The delay reads the user-configured talk interval and floors it at
+		# 30 days (the mod-wide minimum, cf. votc_battle_report_delay), so no
+		# setting can schedule talks more often than monthly.
+		trigger_event = {
+			id = votc_ce_initiative.1
+			days = votc_talk_interval_delay
 		}
 	}
 }
@@ -586,7 +558,7 @@ votc_ce_initiative.111 = {
 	immediate = {
 		set_global_variable = {
 			name = votc_ce_initiative_freq
-				value = 14
+				value = 30
 		}
 		trigger_event = votc_ce_initiative.110
 	}
@@ -599,7 +571,7 @@ votc_ce_initiative.112 = {
 	immediate = {
 		set_global_variable = {
 				name = votc_ce_initiative_freq
-				value = 30
+				value = 91
 			}
 		trigger_event = votc_ce_initiative.110
 	}
@@ -612,7 +584,7 @@ votc_ce_initiative.113 = {
 	immediate = {
 		set_global_variable = {
 			name = votc_ce_initiative_freq
-				value = 91
+				value = 182
 		}
 		trigger_event = votc_ce_initiative.110
 	}
@@ -625,7 +597,7 @@ votc_ce_initiative.114 = {
 	immediate = {
 		set_global_variable = {
 			name = votc_ce_initiative_freq
-				value = 182
+				value = 365
 		}
 		trigger_event = votc_ce_initiative.110
 	}
@@ -1024,7 +996,7 @@ votc_ce_initiative.194 = {
 		remove_global_variable = votc_ce_initiative_off
 		set_global_variable = {
 			name = votc_ce_initiative_freq
-				value = 14
+				value = 30
 		}
 		set_global_variable = {
 			name = votc_ce_initiative_chance
