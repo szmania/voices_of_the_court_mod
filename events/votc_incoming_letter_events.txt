@@ -1774,6 +1774,7 @@ votc_incoming_letter_event.0015 = {
 ## Fired by on_war_started. root has no expected scope; scope:attacker, scope:defender, scope:war are available.
 
 votc_incoming_letter_event.0006 = {
+	type = character_event
 	hidden = yes
 
 	immediate = {

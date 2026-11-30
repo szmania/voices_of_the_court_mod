@@ -2344,8 +2344,6 @@ votc_start_incoming_letter_effect = {
 										name = votc_incoming_letters_global_cooldown
 										days = 180
 									}
-\t\t\t\t\t\t\t\t\t\tdays = 90
-								if = {
 									limit = { $TYPE$ = flag:vassal_memorial }
 									set_variable = {
 										name = votc_incoming_letter_vassal_cooldown
@@ -2553,26 +2551,22 @@ votc_start_incoming_letter_effect = {
 # timed variable would silently expire and reset the player's choices.
 votc_incoming_letters_apply_default_settings_effect = {
 	set_variable = {
-		name = votc_incoming_letters_enabled
-		value = 1
-	}
-	if = {
 		limit = { NOT = { has_variable = votc_incoming_letters_frequency } }
 		set_variable = {
 			name = votc_incoming_letters_frequency
-\t\t\tvalue = 3
+			value = 3
 		}
 	}
 	if = {
 		limit = { NOT = { has_variable = votc_incoming_letters_event_frequency } }
 		set_variable = {
-\t\t\tvalue = 3
+			name = votc_incoming_letters_event_frequency
 			value = 3
 		}
 	}
 	if = {
 		limit = { NOT = { has_variable = votc_incoming_letters_family_frequency } }
-\t\t\tvalue = 3
+		set_variable = {
 			name = votc_incoming_letters_family_frequency
 			value = 3
 		}
