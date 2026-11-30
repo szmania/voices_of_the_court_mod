@@ -104,6 +104,41 @@ battle_report_event.9000 = {
 							exists = scope:votc_battle_report_player
 						}
 
+						# Snapshot the battle scopes into globals so the delayed delivery
+						# events (.9021-.9035) and their run scripts can still reach them
+						# after this event's scope stack is gone.
+						set_global_variable = {
+							name = votc_battle_report_player_scope
+							value = scope:votc_battle_report_player
+						}
+						set_global_variable = {
+							name = votc_battle_report_location_scope
+							value = scope:votc_battle_report_location
+						}
+						set_global_variable = {
+							name = votc_battle_report_winner_scope
+							value = scope:votc_battle_report_winner
+						}
+						set_global_variable = {
+							name = votc_battle_report_loser_scope
+							value = scope:votc_battle_report_loser
+						}
+						if = {
+							limit = { exists = scope:votc_battle_report_winner_commander }
+							set_global_variable = {
+								name = votc_battle_report_winner_commander_scope
+								value = scope:votc_battle_report_winner_commander
+							}
+						}
+						if = {
+							limit = { exists = scope:votc_battle_report_loser_commander }
+							set_global_variable = {
+								name = votc_battle_report_loser_commander_scope
+								value = scope:votc_battle_report_loser_commander
+							}
+						}
+
+
 						scope:votc_battle_report_player = {
 							set_variable = {
 								name = votc_battle_report_delay_days
@@ -555,7 +590,8 @@ battle_report_event.9000 = {
 				debug_log = "VOTC:BATTLE_REPORT/;/skipped/;/no_player/;/[GetCurrentDate.GetStringShort]"
 				# Diagnostic: log participant IDs so future sessions can distinguish
 				# a genuine AI-vs-AI battle from a trigger scope bug.
-				debug_log = "VOTC:BATTLE_REPORT/;/no_player_detail/;/winner=[side_primary_participant.Char.GetID]/;/loser=[enemy_side.side_primary_participant.Char.GetID]"
+				side_primary_participant = { debug_log = "VOTC:BATTLE_REPORT/;/no_player_detail/;/winner=[THIS.Char.GetID]" }
+				enemy_side.side_primary_participant = { debug_log = "VOTC:BATTLE_REPORT/;/no_player_detail/;/loser=[THIS.Char.GetID]" }
 				side_commander ?= { debug_log = "VOTC:BATTLE_REPORT/;/no_player_detail/;/winner_cmdr=[THIS.Char.GetID]" }
 				enemy_side.side_commander ?= { debug_log = "VOTC:BATTLE_REPORT/;/no_player_detail/;/loser_cmdr=[THIS.Char.GetID]" }
 			}
@@ -607,6 +643,12 @@ battle_report_event.9021 = {
 		remove_global_variable ?= votc_battle_report_1
 		remove_variable ?= votc_battle_report_1_timer
 		remove_variable ?= votc_battle_report_1_sent_day
+			remove_global_variable ?= votc_battle_report_player_scope
+			remove_global_variable ?= votc_battle_report_location_scope
+			remove_global_variable ?= votc_battle_report_winner_scope
+			remove_global_variable ?= votc_battle_report_loser_scope
+			remove_global_variable ?= votc_battle_report_winner_commander_scope
+			remove_global_variable ?= votc_battle_report_loser_commander_scope
 	}
 	widget = {
 		gui = "event_window_widget_battle_report_1"
@@ -623,6 +665,12 @@ battle_report_event.9022 = {
 		remove_global_variable ?= votc_battle_report_2
 		remove_variable ?= votc_battle_report_2_timer
 		remove_variable ?= votc_battle_report_2_sent_day
+			remove_global_variable ?= votc_battle_report_player_scope
+			remove_global_variable ?= votc_battle_report_location_scope
+			remove_global_variable ?= votc_battle_report_winner_scope
+			remove_global_variable ?= votc_battle_report_loser_scope
+			remove_global_variable ?= votc_battle_report_winner_commander_scope
+			remove_global_variable ?= votc_battle_report_loser_commander_scope
 	}
 	widget = {
 		gui = "event_window_widget_battle_report_2"
@@ -639,6 +687,12 @@ battle_report_event.9023 = {
 		remove_global_variable ?= votc_battle_report_3
 		remove_variable ?= votc_battle_report_3_timer
 		remove_variable ?= votc_battle_report_3_sent_day
+			remove_global_variable ?= votc_battle_report_player_scope
+			remove_global_variable ?= votc_battle_report_location_scope
+			remove_global_variable ?= votc_battle_report_winner_scope
+			remove_global_variable ?= votc_battle_report_loser_scope
+			remove_global_variable ?= votc_battle_report_winner_commander_scope
+			remove_global_variable ?= votc_battle_report_loser_commander_scope
 	}
 	widget = {
 		gui = "event_window_widget_battle_report_3"
@@ -655,6 +709,12 @@ battle_report_event.9024 = {
 		remove_global_variable ?= votc_battle_report_4
 		remove_variable ?= votc_battle_report_4_timer
 		remove_variable ?= votc_battle_report_4_sent_day
+			remove_global_variable ?= votc_battle_report_player_scope
+			remove_global_variable ?= votc_battle_report_location_scope
+			remove_global_variable ?= votc_battle_report_winner_scope
+			remove_global_variable ?= votc_battle_report_loser_scope
+			remove_global_variable ?= votc_battle_report_winner_commander_scope
+			remove_global_variable ?= votc_battle_report_loser_commander_scope
 	}
 	widget = {
 		gui = "event_window_widget_battle_report_4"
@@ -671,6 +731,12 @@ battle_report_event.9025 = {
 		remove_global_variable ?= votc_battle_report_5
 		remove_variable ?= votc_battle_report_5_timer
 		remove_variable ?= votc_battle_report_5_sent_day
+			remove_global_variable ?= votc_battle_report_player_scope
+			remove_global_variable ?= votc_battle_report_location_scope
+			remove_global_variable ?= votc_battle_report_winner_scope
+			remove_global_variable ?= votc_battle_report_loser_scope
+			remove_global_variable ?= votc_battle_report_winner_commander_scope
+			remove_global_variable ?= votc_battle_report_loser_commander_scope
 	}
 	widget = {
 		gui = "event_window_widget_battle_report_5"
@@ -687,6 +753,12 @@ battle_report_event.9026 = {
 		remove_global_variable ?= votc_battle_report_6
 		remove_variable ?= votc_battle_report_6_timer
 		remove_variable ?= votc_battle_report_6_sent_day
+			remove_global_variable ?= votc_battle_report_player_scope
+			remove_global_variable ?= votc_battle_report_location_scope
+			remove_global_variable ?= votc_battle_report_winner_scope
+			remove_global_variable ?= votc_battle_report_loser_scope
+			remove_global_variable ?= votc_battle_report_winner_commander_scope
+			remove_global_variable ?= votc_battle_report_loser_commander_scope
 	}
 	widget = {
 		gui = "event_window_widget_battle_report_6"
@@ -703,6 +775,12 @@ battle_report_event.9027 = {
 		remove_global_variable ?= votc_battle_report_7
 		remove_variable ?= votc_battle_report_7_timer
 		remove_variable ?= votc_battle_report_7_sent_day
+			remove_global_variable ?= votc_battle_report_player_scope
+			remove_global_variable ?= votc_battle_report_location_scope
+			remove_global_variable ?= votc_battle_report_winner_scope
+			remove_global_variable ?= votc_battle_report_loser_scope
+			remove_global_variable ?= votc_battle_report_winner_commander_scope
+			remove_global_variable ?= votc_battle_report_loser_commander_scope
 	}
 	widget = {
 		gui = "event_window_widget_battle_report_7"
@@ -719,6 +797,12 @@ battle_report_event.9028 = {
 		remove_global_variable ?= votc_battle_report_8
 		remove_variable ?= votc_battle_report_8_timer
 		remove_variable ?= votc_battle_report_8_sent_day
+			remove_global_variable ?= votc_battle_report_player_scope
+			remove_global_variable ?= votc_battle_report_location_scope
+			remove_global_variable ?= votc_battle_report_winner_scope
+			remove_global_variable ?= votc_battle_report_loser_scope
+			remove_global_variable ?= votc_battle_report_winner_commander_scope
+			remove_global_variable ?= votc_battle_report_loser_commander_scope
 	}
 	widget = {
 		gui = "event_window_widget_battle_report_8"
@@ -735,6 +819,12 @@ battle_report_event.9029 = {
 		remove_global_variable ?= votc_battle_report_9
 		remove_variable ?= votc_battle_report_9_timer
 		remove_variable ?= votc_battle_report_9_sent_day
+			remove_global_variable ?= votc_battle_report_player_scope
+			remove_global_variable ?= votc_battle_report_location_scope
+			remove_global_variable ?= votc_battle_report_winner_scope
+			remove_global_variable ?= votc_battle_report_loser_scope
+			remove_global_variable ?= votc_battle_report_winner_commander_scope
+			remove_global_variable ?= votc_battle_report_loser_commander_scope
 	}
 	widget = {
 		gui = "event_window_widget_battle_report_9"
@@ -751,6 +841,12 @@ battle_report_event.9030 = {
 		remove_global_variable ?= votc_battle_report_10
 		remove_variable ?= votc_battle_report_10_timer
 		remove_variable ?= votc_battle_report_10_sent_day
+			remove_global_variable ?= votc_battle_report_player_scope
+			remove_global_variable ?= votc_battle_report_location_scope
+			remove_global_variable ?= votc_battle_report_winner_scope
+			remove_global_variable ?= votc_battle_report_loser_scope
+			remove_global_variable ?= votc_battle_report_winner_commander_scope
+			remove_global_variable ?= votc_battle_report_loser_commander_scope
 	}
 	widget = {
 		gui = "event_window_widget_battle_report_10"
@@ -767,6 +863,12 @@ battle_report_event.9031 = {
 		remove_global_variable ?= votc_battle_report_11
 		remove_variable ?= votc_battle_report_11_timer
 		remove_variable ?= votc_battle_report_11_sent_day
+			remove_global_variable ?= votc_battle_report_player_scope
+			remove_global_variable ?= votc_battle_report_location_scope
+			remove_global_variable ?= votc_battle_report_winner_scope
+			remove_global_variable ?= votc_battle_report_loser_scope
+			remove_global_variable ?= votc_battle_report_winner_commander_scope
+			remove_global_variable ?= votc_battle_report_loser_commander_scope
 	}
 	widget = {
 		gui = "event_window_widget_battle_report_11"
@@ -783,6 +885,12 @@ battle_report_event.9032 = {
 		remove_global_variable ?= votc_battle_report_12
 		remove_variable ?= votc_battle_report_12_timer
 		remove_variable ?= votc_battle_report_12_sent_day
+			remove_global_variable ?= votc_battle_report_player_scope
+			remove_global_variable ?= votc_battle_report_location_scope
+			remove_global_variable ?= votc_battle_report_winner_scope
+			remove_global_variable ?= votc_battle_report_loser_scope
+			remove_global_variable ?= votc_battle_report_winner_commander_scope
+			remove_global_variable ?= votc_battle_report_loser_commander_scope
 	}
 	widget = {
 		gui = "event_window_widget_battle_report_12"
@@ -799,6 +907,12 @@ battle_report_event.9033 = {
 		remove_global_variable ?= votc_battle_report_13
 		remove_variable ?= votc_battle_report_13_timer
 		remove_variable ?= votc_battle_report_13_sent_day
+			remove_global_variable ?= votc_battle_report_player_scope
+			remove_global_variable ?= votc_battle_report_location_scope
+			remove_global_variable ?= votc_battle_report_winner_scope
+			remove_global_variable ?= votc_battle_report_loser_scope
+			remove_global_variable ?= votc_battle_report_winner_commander_scope
+			remove_global_variable ?= votc_battle_report_loser_commander_scope
 	}
 	widget = {
 		gui = "event_window_widget_battle_report_13"
@@ -815,6 +929,12 @@ battle_report_event.9034 = {
 		remove_global_variable ?= votc_battle_report_14
 		remove_variable ?= votc_battle_report_14_timer
 		remove_variable ?= votc_battle_report_14_sent_day
+			remove_global_variable ?= votc_battle_report_player_scope
+			remove_global_variable ?= votc_battle_report_location_scope
+			remove_global_variable ?= votc_battle_report_winner_scope
+			remove_global_variable ?= votc_battle_report_loser_scope
+			remove_global_variable ?= votc_battle_report_winner_commander_scope
+			remove_global_variable ?= votc_battle_report_loser_commander_scope
 	}
 	widget = {
 		gui = "event_window_widget_battle_report_14"
@@ -831,6 +951,12 @@ battle_report_event.9035 = {
 		remove_global_variable ?= votc_battle_report_15
 		remove_variable ?= votc_battle_report_15_timer
 		remove_variable ?= votc_battle_report_15_sent_day
+			remove_global_variable ?= votc_battle_report_player_scope
+			remove_global_variable ?= votc_battle_report_location_scope
+			remove_global_variable ?= votc_battle_report_winner_scope
+			remove_global_variable ?= votc_battle_report_loser_scope
+			remove_global_variable ?= votc_battle_report_winner_commander_scope
+			remove_global_variable ?= votc_battle_report_loser_commander_scope
 	}
 	widget = {
 		gui = "event_window_widget_battle_report_15"

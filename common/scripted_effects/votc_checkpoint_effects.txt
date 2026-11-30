@@ -236,6 +236,7 @@ votc_init_campaign_id_effect = {
 					has_global_variable = talk_second_scope
 					has_global_variable = talk_scene
 					has_global_variable = votc_incoming_letter_player_scope
+					has_global_variable = votc_battle_report_player_scope
 				}
 			}
 			set_global_variable = { name = votc_campaign_bootstrap_kind value = 3 }

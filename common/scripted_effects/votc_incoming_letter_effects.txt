@@ -1,4 +1,4 @@
-﻿# VOTC NPC-initiated letters: shared effects.
+# VOTC NPC-initiated letters: shared effects.
 # Effects that note "assumes scope:actor=player, scope:recipient=author" rely on
 # those saved scopes being present when called.
 
@@ -2332,7 +2332,7 @@ votc_start_incoming_letter_effect = {
 									limit = { var:votc_incoming_letters_frequency = 3 }
 									set_variable = {
 										name = votc_incoming_letters_global_cooldown
-\t\t\t\t\t\t\t\t\t\tdays = 45
+										days = 45
 									}
 								}
 								else_if = {
