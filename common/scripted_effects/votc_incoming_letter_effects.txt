@@ -2533,6 +2533,7 @@ votc_start_incoming_letter_effect = {
 	}
 	else = {
 		debug_log = "VOTC:INCOMING_LETTER/;/skipped/;/assert/actor_is_ai"
+	}
 }
 
 # ------------------------------
