@@ -1353,7 +1353,6 @@ votc_start_incoming_letter_effect = {
 									votc_ce_initiative_record_letter_sender = yes
 								}
 							}
-							}
 
 							# Preserve event-specific scopes for localization in the context line.
 							if = {
@@ -1427,43 +1426,43 @@ votc_start_incoming_letter_effect = {
 									$TYPE$ = flag:deathbed_letter
 									exists = global_var:votc_incoming_letter_fact_deceased
 								}
-							}
-						else_if = {
-							limit = {
-								$TYPE$ = flag:pilgrimage_tales
-								exists = global_var:votc_incoming_letter_fact_traveller
-							}
-						}
-						else_if = {
-							limit = {
-								$TYPE$ = flag:tour_tales
-								exists = global_var:votc_incoming_letter_fact_traveller
-							}
-						}
-						else_if = {
-							limit = {
-								$TYPE$ = flag:wedding_tales
-								exists = global_var:votc_incoming_letter_fact_traveller
-							}
-						}
-						else_if = {
-							limit = {
-								$TYPE$ = flag:hunt_tales
-								exists = global_var:votc_incoming_letter_fact_traveller
-							}
-						}
-						else_if = {
-							limit = {
-								$TYPE$ = flag:tournament_tales
-								exists = global_var:votc_incoming_letter_fact_traveller
-							}
-						}
-						else_if = {
-							limit = {
-								$TYPE$ = flag:travel_tales
-								exists = global_var:votc_incoming_letter_fact_traveller
-							}
-						}
+                            }
+                            else_if = {
+                                limit = {
+                                    $TYPE$ = flag:pilgrimage_tales
+                                    exists = global_var:votc_incoming_letter_fact_traveller
+                                }
+                            }
+                            else_if = {
+                                limit = {
+                                    $TYPE$ = flag:tour_tales
+                                    exists = global_var:votc_incoming_letter_fact_traveller
+                                }
+                            }
+                            else_if = {
+                                limit = {
+                                    $TYPE$ = flag:wedding_tales
+                                    exists = global_var:votc_incoming_letter_fact_traveller
+                                }
+                            }
+                            else_if = {
+                                limit = {
+                                    $TYPE$ = flag:hunt_tales
+                                    exists = global_var:votc_incoming_letter_fact_traveller
+                                }
+                            }
+                            else_if = {
+                                limit = {
+                                    $TYPE$ = flag:tournament_tales
+                                    exists = global_var:votc_incoming_letter_fact_traveller
+                                }
+                            }
+                            else_if = {
+                                limit = {
+                                    $TYPE$ = flag:travel_tales
+                                    exists = global_var:votc_incoming_letter_fact_traveller
+                                }
+                            }
 							else_if = {
 								limit = {
 									$TYPE$ = flag:faction_warning
@@ -2406,48 +2405,48 @@ votc_start_incoming_letter_effect = {
 										days = 90
 									}
 								}
-							else_if = {
-								limit = { $TYPE$ = flag:pilgrimage_tales }
-								set_variable = {
-									name = votc_incoming_letter_pilgrimage_cooldown
-									days = 180
-								}
-							}
-							else_if = {
-								limit = { $TYPE$ = flag:tour_tales }
-								set_variable = {
-									name = votc_incoming_letter_pilgrimage_cooldown
-									days = 180
-								}
-							}
-							else_if = {
-								limit = { $TYPE$ = flag:wedding_tales }
-								set_variable = {
-									name = votc_incoming_letter_pilgrimage_cooldown
-									days = 180
-								}
-							}
-							else_if = {
-								limit = { $TYPE$ = flag:hunt_tales }
-								set_variable = {
-									name = votc_incoming_letter_pilgrimage_cooldown
-									days = 180
-								}
-							}
-							else_if = {
-								limit = { $TYPE$ = flag:tournament_tales }
-								set_variable = {
-									name = votc_incoming_letter_pilgrimage_cooldown
-									days = 180
-								}
-							}
-							else_if = {
-								limit = { $TYPE$ = flag:travel_tales }
-								set_variable = {
-									name = votc_incoming_letter_pilgrimage_cooldown
-									days = 180
-								}
-							}
+                                else_if = {
+                                    limit = { $TYPE$ = flag:pilgrimage_tales }
+                                    set_variable = {
+                                        name = votc_incoming_letter_pilgrimage_cooldown
+                                        days = 180
+                                    }
+                                }
+                                else_if = {
+                                    limit = { $TYPE$ = flag:tour_tales }
+                                    set_variable = {
+                                        name = votc_incoming_letter_pilgrimage_cooldown
+                                        days = 180
+                                    }
+                                }
+                                else_if = {
+                                    limit = { $TYPE$ = flag:wedding_tales }
+                                    set_variable = {
+                                        name = votc_incoming_letter_pilgrimage_cooldown
+                                        days = 180
+                                    }
+                                }
+                                else_if = {
+                                    limit = { $TYPE$ = flag:hunt_tales }
+                                    set_variable = {
+                                        name = votc_incoming_letter_pilgrimage_cooldown
+                                        days = 180
+                                    }
+                                }
+                                else_if = {
+                                    limit = { $TYPE$ = flag:tournament_tales }
+                                    set_variable = {
+                                        name = votc_incoming_letter_pilgrimage_cooldown
+                                        days = 180
+                                    }
+                                }
+                                else_if = {
+                                    limit = { $TYPE$ = flag:travel_tales }
+                                    set_variable = {
+                                        name = votc_incoming_letter_pilgrimage_cooldown
+                                        days = 180
+                                    }
+                                }
 								else_if = {
 									limit = { $TYPE$ = flag:faction_warning }
 									set_variable = {
@@ -2505,12 +2504,12 @@ votc_start_incoming_letter_effect = {
 								}
 							}
 
-						# Clean up the transient slot marker.
-						scope:actor = {
-							remove_variable ?= votc_incoming_letter_current_slot
-							remove_variable ?= votc_sender_role
-							remove_variable ?= votc_death_category
-						}
+                            # Clean up the transient slot marker.
+                            scope:actor = {
+                                remove_variable ?= votc_incoming_letter_current_slot
+                                remove_variable ?= votc_sender_role
+                                remove_variable ?= votc_death_category
+                            }
 						}
 						else = {
 							# Allocation failed; the allocation effect has already logged skipped/full.
