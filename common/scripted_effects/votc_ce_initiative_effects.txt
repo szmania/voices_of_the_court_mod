@@ -58,7 +58,7 @@ set_global_variable = { name = votc_ce_initiative_letter_freq value = 90 }
 		# per quarter from both systems combined.
 		if = {
 			limit = { NOT = { has_global_variable = votc_letter_quarter_cap } }
-\t\t\tset_global_variable = { name = votc_letter_quarter_cap value = 4 }
+            set_global_variable = { name = votc_letter_quarter_cap value = 4 }
 		}
 		# VOTC-194: keep the rolling quarter counter alive on ongoing saves -
 		# the quarterly watchdog re-seeds it whenever the 91-day expiry lapses
