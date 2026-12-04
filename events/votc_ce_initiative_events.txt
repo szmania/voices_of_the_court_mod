@@ -15,6 +15,7 @@
 #   .153   RETIRED (VOTC-194 §30) - superseded by the stock parchment chain (.152 -> message_event.362 + compose-on-close); the id is kept free, not reused.
 #   .160   token   invisible clipboard token for a letter
 #   .100   settings hub
+#   .101   toggle on / off
 #   .110   interval page      .111 / .112 / .113 / .114
 #   .120   probability page   .121 / .122 / .123 / .124 / .125
 #   .130   test now (talk)
@@ -958,11 +959,11 @@ votc_ce_initiative.192 = {
 		remove_global_variable = votc_ce_initiative_off
 		set_global_variable = {
 			name = votc_ce_initiative_freq
-				value = 182
+			value = 182
 		}
 		set_global_variable = {
 			name = votc_ce_initiative_chance
-				value = 15
+			value = 15
 		}
 		trigger_event = votc_ce_initiative.190
 	}
