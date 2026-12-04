@@ -1,4 +1,4 @@
-version="2.7.1"
+version="2.8.0"
 tags={
 	"Gameplay"
     "1.21 'Florin'"
